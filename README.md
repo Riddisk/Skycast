@@ -12,16 +12,6 @@ Once deployed via GitHub Pages, your live site will be available at:
 https://<your-github-username>.github.io/<your-repo-name>/
 ```
 
----
-
-## Screenshots
-
-> Add screenshots of your live deployment inside `assets/images/` and link them below:
-> - **Desktop Dashboard:** `assets/images/screenshot-desktop.png`
-> - **Mobile Responsive View:** `assets/images/screenshot-mobile.png`
-
----
-
 ## Features
 
 - **Global City Search & Autocomplete:** Real-time city suggestions powered by the Open-Meteo Geocoding API with keyboard navigation (`ArrowUp`, `ArrowDown`, `Enter`, `Escape`) and request cancellation (`AbortController`).
