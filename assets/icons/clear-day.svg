@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE680"/>
+      <stop offset="100%" stop-color="#FF9F2E"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="14" fill="url(#sunCore)"/>
+  <g stroke="#FFD15C" stroke-width="3.2" stroke-linecap="round">
+    <line x1="32" y1="7" x2="32" y2="13"/>
+    <line x1="32" y1="51" x2="32" y2="57"/>
+    <line x1="7" y1="32" x2="13" y2="32"/>
+    <line x1="51" y1="32" x2="57" y2="32"/>
+    <line x1="14.3" y1="14.3" x2="18.6" y2="18.6"/>
+    <line x1="45.4" y1="45.4" x2="49.7" y2="49.7"/>
+    <line x1="49.7" y1="14.3" x2="45.4" y2="18.6"/>
+    <line x1="18.6" y1="45.4" x2="14.3" y2="49.7"/>
+  </g>
+</svg>

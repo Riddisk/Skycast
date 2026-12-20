@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sunGrad" x1="12" y1="8" x2="40" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD86F"/>
+      <stop offset="100%" stop-color="#FF9F43"/>
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="16" y1="24" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#55C8FF"/>
+      <stop offset="100%" stop-color="#168BFA"/>
+    </linearGradient>
+  </defs>
+  <circle cx="26" cy="24" r="12" fill="url(#sunGrad)"/>
+  <path d="M44 48H21C15.477 48 11 43.523 11 38C11 32.893 14.826 28.68 19.768 28.074C21.55 22.801 26.535 19 32.4 19C39.69 19 45.6 24.91 45.6 32.2C45.6 32.456 45.593 32.71 45.578 32.963C49.776 33.743 53 37.425 53 41.85C53 45.247 50.247 48 46.85 48H44Z" fill="url(#cloudGrad)"/>
+</svg>

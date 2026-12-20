@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="snCloud" x1="14" y1="12" x2="50" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6F2FF"/>
+      <stop offset="100%" stop-color="#9BC5F5"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 40H20C14.477 40 10 35.523 10 30C10 24.893 13.826 20.68 18.768 20.074C20.55 14.801 25.535 11 31.4 11C38.69 11 44.6 16.91 44.6 24.2C44.6 24.456 44.593 24.71 44.578 24.963C48.776 25.743 52 29.425 52 33.85C52 37.247 49.247 40 45.85 40H46Z" fill="url(#snCloud)"/>
+  <g fill="#BFE4FF">
+    <circle cx="21" cy="48" r="2.6"/>
+    <circle cx="31" cy="52" r="2.6"/>
+    <circle cx="41" cy="48" r="2.6"/>
+    <circle cx="26" cy="56" r="2"/>
+    <circle cx="37" cy="56" r="2"/>
+  </g>
+</svg>

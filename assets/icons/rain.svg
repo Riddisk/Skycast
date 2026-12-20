@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="rnCloud" x1="14" y1="12" x2="50" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BFD9F5"/>
+      <stop offset="100%" stop-color="#6B9CD4"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 40H20C14.477 40 10 35.523 10 30C10 24.893 13.826 20.68 18.768 20.074C20.55 14.801 25.535 11 31.4 11C38.69 11 44.6 16.91 44.6 24.2C44.6 24.456 44.593 24.71 44.578 24.963C48.776 25.743 52 29.425 52 33.85C52 37.247 49.247 40 45.85 40H46Z" fill="url(#rnCloud)"/>
+  <g stroke="#3DB8FF" stroke-width="3.2" stroke-linecap="round">
+    <line x1="21" y1="45" x2="17" y2="55"/>
+    <line x1="31" y1="45" x2="27" y2="55"/>
+    <line x1="41" y1="45" x2="37" y2="55"/>
+  </g>
+</svg>
