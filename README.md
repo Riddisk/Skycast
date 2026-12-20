@@ -2,16 +2,6 @@
 
 SkyCast is a modern, responsive, glassmorphic weather forecasting dashboard built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)**. Powered by the **Open-Meteo Weather & Geocoding APIs**, it delivers live atmospheric conditions, 24-hour forecasts, 7-day outlooks, and interactive Chart.js analytics for any city worldwide—with zero API keys or backend required.
 
----
-
-## Live Demo
-
-Once deployed via GitHub Pages, your live site will be available at:
-
-```text
-https://<your-github-username>.github.io/<your-repo-name>/
-```
-
 ## Features
 
 - **Global City Search & Autocomplete:** Real-time city suggestions powered by the Open-Meteo Geocoding API with keyboard navigation (`ArrowUp`, `ArrowDown`, `Enter`, `Escape`) and request cancellation (`AbortController`).
@@ -106,15 +96,6 @@ Open the project folder in VS Code, right-click `index.html`, and select **Open 
 
 ---
 
-## GitHub Pages Deployment
-
-1. Push the repository to GitHub (ensuring `index.html` is in the root directory).
-2. Open your repository on GitHub and go to **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)` folder, then click **Save**.
-5. Wait 1–2 minutes for GitHub Pages to build and publish your site.
-
----
 
 ## Developer Information
 
